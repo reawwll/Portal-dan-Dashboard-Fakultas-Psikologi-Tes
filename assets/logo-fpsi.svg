@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Tempat logo UNTAR Fakultas Psikologi">
+  <rect x="4" y="4" width="112" height="112" rx="18" fill="#fff5f5" stroke="#b71c1c" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="60" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#b71c1c">TEMPAT LOGO</text>
+  <text x="60" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#7f0f14">UNTAR</text>
+  <text x="60" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#7f0f14">Fak. Psikologi</text>
+  <text x="60" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#7f0f14">ganti: assets/logo-fpsi.png</text>
+</svg>
