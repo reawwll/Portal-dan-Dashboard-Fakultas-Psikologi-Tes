@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-08T15:42:31.408Z",
+  "updated": "2026-12-08T15:44:10.492Z",
   "auth": {
     "salt": "c1sccO7ABAqLepIDvy8lDg==",
     "tokSalt": "XbGxecUcWwnaAj+aZxzkwA==",
     "hash": "XvS2qCB3ucRkNflKhtOlsR+/m8kNd3A+uHSfo7o27ec=",
-    "encToken": "ISn5vR+5vQEtjAuk.a6g8dPgQJwIlK4PGgL6zz0oPx3ekMUxcIBZgx6McHpBczDgpn9UHdjU7yRDdRCcJ9E8viuTjDk6hGYQVWPlumVUQ2XwhArWJlDWjh5MPZd1eoQ3Go2eRyXBsnhhAE65jZRSKsz4VWOjUpu2pdw=="
+    "encToken": "JCmleyBT51dIk3jE.Ms9HMRGCGjuTn8duoP+B2YGyO/7Wczla2z+FvwdQbl5iGVlerxSnTuGcoepaK/CrjTC9O+zFb5n3iYwKWtlo9dZ2Gnov8RZ+/MkHdUDtQBDXtX9wO+SAAf9kwo5udh3xA+DqTC6RbocAc7oudw=="
   },
   "dashboards": [
     {
@@ -15,7 +15,7 @@
       "jenis": [
         {
           "id": "x6xfk",
-          "name": "Kebijakan Mutu",
+          "name": "Testing File Kebijakan Mutu",
           "color": "#b71c1c",
           "bidang": [
             {
@@ -25,7 +25,7 @@
               "files": [
                 {
                   "id": "x1ox1",
-                  "name": "Kebijakan Mutu Akademik",
+                  "name": "Testing Kebijakan Mutu Akademik",
                   "url": "",
                   "note": "Contoh"
                 },
