@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "updated": null,
+  "auth": {
+    "salt": "c1sccO7ABAqLepIDvy8lDg==",
+    "tokSalt": "XbGxecUcWwnaAj+aZxzkwA==",
+    "hash": "XvS2qCB3ucRkNflKhtOlsR+/m8kNd3A+uHSfo7o27ec=",
+    "encToken": null
+  },
+  "dashboards": [
+    {
+      "id": "fpsi",
+      "title": "Dashboard FPSI",
+      "desc": "Dokumen penjaminan mutu tingkat Fakultas Psikologi, dikelompokkan menurut jenis dokumen dan bidang.",
+      "jenis": [
+        {
+          "id": "x6xfk",
+          "name": "Kebijakan Mutu",
+          "color": "#b71c1c",
+          "bidang": [
+            {
+              "id": "x3uoy",
+              "name": "Akademik",
+              "color": "#b71c1c",
+              "files": [
+                {
+                  "id": "x1ox1",
+                  "name": "Kebijakan Mutu Akademik",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "x27vd",
+                  "name": "Kebijakan Kurikulum",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x5gmn",
+              "name": "Kemahasiswaan",
+              "color": "#e53935",
+              "files": [
+                {
+                  "id": "x4igs",
+                  "name": "Kebijakan Kemahasiswaan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xd4ir",
+          "name": "Manual Mutu",
+          "color": "#8e0000",
+          "bidang": [
+            {
+              "id": "x9w2i",
+              "name": "Penjaminan Mutu",
+              "color": "#8e0000",
+              "files": [
+                {
+                  "id": "x73hc",
+                  "name": "Manual Sistem Penjaminan Mutu Internal",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "x8gvq",
+                  "name": "Manual Audit Mutu Internal",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "xcrq8",
+              "name": "Penelitian & PkM",
+              "color": "#c2185b",
+              "files": [
+                {
+                  "id": "xaknn",
+                  "name": "Manual Penelitian",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "xb8n7",
+                  "name": "Manual Pengabdian kepada Masyarakat",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xm38m",
+          "name": "Standar Mutu",
+          "color": "#e64a19",
+          "bidang": [
+            {
+              "id": "xh7p5",
+              "name": "Akademik",
+              "color": "#e64a19",
+              "files": [
+                {
+                  "id": "xe5i5",
+                  "name": "Standar Kompetensi Lulusan",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "xfl7q",
+                  "name": "Standar Proses Pembelajaran",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "xgnfc",
+                  "name": "Standar Penilaian",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "xjz8m",
+              "name": "SDM",
+              "color": "#ef6c00",
+              "files": [
+                {
+                  "id": "xi9oy",
+                  "name": "Standar Dosen & Tenaga Kependidikan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "xldpi",
+              "name": "Sarana Prasarana",
+              "color": "#f9a825",
+              "files": [
+                {
+                  "id": "xkjjs",
+                  "name": "Standar Sarana dan Prasarana",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xunt9",
+          "name": "SOP & Formulir",
+          "color": "#d32f2f",
+          "bidang": [
+            {
+              "id": "xp8pg",
+              "name": "Akademik",
+              "color": "#d32f2f",
+              "files": [
+                {
+                  "id": "xnrz7",
+                  "name": "SOP Bimbingan Skripsi",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "xoujh",
+                  "name": "Formulir Pengajuan Cuti Akademik",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "xrvhx",
+              "name": "Kemahasiswaan",
+              "color": "#b71c1c",
+              "files": [
+                {
+                  "id": "xqz40",
+                  "name": "SOP Beasiswa",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "xtpmw",
+              "name": "Keuangan",
+              "color": "#6a1b9a",
+              "files": [
+                {
+                  "id": "xs6gr",
+                  "name": "SOP Pengajuan Dana Kegiatan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "untar",
+      "title": "Dashboard UNTAR",
+      "desc": "Dokumen tingkat Universitas Tarumanagara yang menjadi acuan bagi fakultas.",
+      "jenis": [
+        {
+          "id": "xy5uu",
+          "name": "Statuta & Peraturan",
+          "color": "#b71c1c",
+          "bidang": [
+            {
+              "id": "xxnw6",
+              "name": "Universitas",
+              "color": "#b71c1c",
+              "files": [
+                {
+                  "id": "xv7fg",
+                  "name": "Statuta Universitas",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "xwgn2",
+                  "name": "Peraturan Akademik Universitas",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x137ew",
+          "name": "Rencana Strategis",
+          "color": "#d32f2f",
+          "bidang": [
+            {
+              "id": "x10cbx",
+              "name": "Renstra",
+              "color": "#d32f2f",
+              "files": [
+                {
+                  "id": "xz45k",
+                  "name": "Rencana Strategis Universitas",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x12edd",
+              "name": "Renop",
+              "color": "#e64a19",
+              "files": [
+                {
+                  "id": "x11z4s",
+                  "name": "Rencana Operasional Tahunan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x17266",
+          "name": "Standar Universitas",
+          "color": "#8e0000",
+          "bidang": [
+            {
+              "id": "x161ln",
+              "name": "SPMI",
+              "color": "#8e0000",
+              "files": [
+                {
+                  "id": "x1434c",
+                  "name": "Kebijakan SPMI Universitas",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "x15zyn",
+                  "name": "Standar SPMI Universitas",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x1cr7i",
+          "name": "Laporan Audit Mutu",
+          "color": "#c2185b",
+          "bidang": [
+            {
+              "id": "x1946e",
+              "name": "AMI",
+              "color": "#c2185b",
+              "files": [
+                {
+                  "id": "x186wa",
+                  "name": "Laporan AMI Tahun Berjalan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x1bhnj",
+              "name": "Tinjauan Manajemen",
+              "color": "#e53935",
+              "files": [
+                {
+                  "id": "x1ay4b",
+                  "name": "Notulen Rapat Tinjauan Manajemen",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "akreditasi",
+      "title": "Dashboard Akreditasi",
+      "desc": "Dokumen dan bukti pendukung akreditasi program studi dan fakultas.",
+      "jenis": [
+        {
+          "id": "x1gxg2",
+          "name": "Instrumen Akreditasi",
+          "color": "#b71c1c",
+          "bidang": [
+            {
+              "id": "x1f3bz",
+              "name": "Instrumen",
+              "color": "#b71c1c",
+              "files": [
+                {
+                  "id": "x1dmuy",
+                  "name": "Matriks Penilaian",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "x1eg9v",
+                  "name": "Pedoman Penyusunan Laporan",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x1lvqr",
+          "name": "Laporan Akreditasi",
+          "color": "#d32f2f",
+          "bidang": [
+            {
+              "id": "x1i89b",
+              "name": "Laporan Evaluasi Diri",
+              "color": "#d32f2f",
+              "files": [
+                {
+                  "id": "x1htx5",
+                  "name": "Laporan Evaluasi Diri (LED)",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x1k64j",
+              "name": "Laporan Kinerja",
+              "color": "#ef6c00",
+              "files": [
+                {
+                  "id": "x1jdfi",
+                  "name": "Laporan Kinerja Program Studi (LKPS)",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x1sppp",
+          "name": "Bukti Pendukung",
+          "color": "#8e0000",
+          "bidang": [
+            {
+              "id": "x1n60z",
+              "name": "Tata Kelola",
+              "color": "#8e0000",
+              "files": [
+                {
+                  "id": "x1munr",
+                  "name": "Bukti Tata Pamong dan Kerja Sama",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x1p8k5",
+              "name": "Pendidikan",
+              "color": "#c2185b",
+              "files": [
+                {
+                  "id": "x1onbu",
+                  "name": "Bukti Kurikulum dan Pembelajaran",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            },
+            {
+              "id": "x1rmxy",
+              "name": "Penelitian & PkM",
+              "color": "#e64a19",
+              "files": [
+                {
+                  "id": "x1qo0b",
+                  "name": "Bukti Penelitian dan PkM",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x1wmzb",
+          "name": "Sertifikat & SK",
+          "color": "#e53935",
+          "bidang": [
+            {
+              "id": "x1vdd4",
+              "name": "Hasil Akreditasi",
+              "color": "#e53935",
+              "files": [
+                {
+                  "id": "x1tt0h",
+                  "name": "SK Akreditasi",
+                  "url": "",
+                  "note": "Contoh"
+                },
+                {
+                  "id": "x1uw9v",
+                  "name": "Sertifikat Akreditasi",
+                  "url": "",
+                  "note": "Contoh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
